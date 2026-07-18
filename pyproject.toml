@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "councilmind"
+version = "0.1.0"
+description = "Backend orchestration foundation for a user-controlled council of AI agents."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Omar AbedelKader" }]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
